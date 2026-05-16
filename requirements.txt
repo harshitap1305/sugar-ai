@@ -19,3 +19,7 @@ httpx
 pydantic-settings
 sentence-transformers
 python-dotenv
+litellm
+langchain-text-splitters
+pytest
+pytest-mock
